@@ -1,0 +1,27 @@
+{
+  "voice_receptionist_agent_id": "699fc3257aab67831bf8b87f",
+  "faq_management_agent_id": "699fc3138d78b3e323bed00c",
+  "rag_id": "699fc2f7f572c99c0ffb74f2",
+  "rag_name": "voicedeskfaqknowledgebase5f8e",
+  "agents": {
+    "voice_receptionist": {
+      "agent_id": "699fc3257aab67831bf8b87f",
+      "name": "Voice Receptionist Agent",
+      "type": "voice",
+      "model": "gpt-4.1",
+      "has_knowledge_base": true,
+      "has_voice_config": true,
+      "has_tools": true,
+      "tools": ["GOOGLECALENDAR_FIND_FREE_SLOTS", "GOOGLECALENDAR_CREATE_EVENT", "GOOGLECALENDAR_LIST_CALENDARS"]
+    },
+    "faq_management": {
+      "agent_id": "699fc3138d78b3e323bed00c",
+      "name": "FAQ Management Agent",
+      "type": "json",
+      "model": "gpt-4.1",
+      "has_knowledge_base": true,
+      "has_voice_config": false,
+      "has_tools": false
+    }
+  }
+}

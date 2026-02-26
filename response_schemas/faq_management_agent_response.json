@@ -1,0 +1,28 @@
+{
+  "agent_name": "FAQ Management Agent",
+  "agent_id": "699fc3138d78b3e323bed00c",
+  "description": "Assists the business owner in drafting, updating, and organizing FAQ content for the knowledge base through a conversational chat interface",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "message": "string",
+    "faq_entries": [
+      {
+        "category": "string",
+        "question": "string",
+        "answer": "string"
+      }
+    ]
+  },
+  "example_response": {
+    "message": "The assistant's response to the business owner",
+    "faq_entries": [
+      {
+        "category": "FAQ category",
+        "question": "The FAQ question",
+        "answer": "The FAQ answer"
+      }
+    ]
+  }
+}
